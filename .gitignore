@@ -4,3 +4,4 @@ find
 grep
 ping
 xargs
+*.txt
