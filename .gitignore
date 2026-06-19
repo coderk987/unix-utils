@@ -1,7 +1,5 @@
 ls
 cat
-find
-grep
-ping
+pp
 xargs
 *.txt

@@ -18,9 +18,8 @@ int main(int argc, char* argv[]){
 
     pid_t pid = fork();
     if(pid==0){
-        //child process
         vector<char *> newargs;
-        newargs.push_back(command);
+        for(int i=1;i<argc;i++) newargs.push_back(argv[i]);
         for(auto &tok: tokens) newargs.push_back(const_cast<char*>(tok.c_str()));
         newargs.push_back(NULL);
         execvp(command, newargs.data());
